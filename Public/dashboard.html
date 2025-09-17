@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Dashboard</h1>
+  <button onclick="loadKeys()">Atualizar Lista</button>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Chave</th>
+        <th>Usuário</th>
+        <th>Status</th>
+        <th>Ação</th>
+      </tr>
+    </thead>
+    <tbody id="keysTable"></tbody>
+  </table>
+
+  <h2>Histórico</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>Chave</th>
+        <th>Usuário</th>
+        <th>Ação</th>
+      </tr>
+    </thead>
+    <tbody id="historyTable"></tbody>
+  </table>
+
+  <a href="cadastro.html">Cadastrar</a>
+  <script src="script.js"></script>
+</body>
+</html>
